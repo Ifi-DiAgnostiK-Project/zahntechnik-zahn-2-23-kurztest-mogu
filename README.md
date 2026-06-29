@@ -1,0 +1,271 @@
+<!--
+author:    Hilke Domsch; Alexander Meiwald
+email:     hilke.domsch@gkz-ev.de
+date:      2025-10-06
+version:   0.0.11
+
+narrator:  Deutsch Female
+language:  de
+
+edit:      https://liascript.github.io/LiveEditor/?/github/Ifi-DiAgnostiK-Project/zahntechnik-zahn-2-23-kurztest-mogu
+
+icon:      https://ifi-diagnostik-project.github.io/assets/img/Logo_234px.png
+logo:      assets/images/bruecke_old.jpeg
+
+title:     Kurztest - Partielle Prothese (MoGu)
+comment:   ZAHN 2-23 Partielle Prothese - Modellguss
+attribute: https://de.wikipedia.org/wiki/Modellgussprothese#/media/Datei:Modellguss-geschiebe.jpg
+tags:      Zahntechniker,
+           Zahnersatz,
+           Prothese,
+           Zahnprothese
+
+link:      style.css
+import:    https://raw.githubusercontent.com/Ifi-DiAgnostiK-Project/LiaScript_DragAndDrop_Template/refs/heads/main/README.md
+           https://raw.githubusercontent.com/Ifi-DiAgnostiK-Project/Piktogramme/refs/heads/main/makros.md
+           https://raw.githubusercontent.com/Ifi-DiAgnostiK-Project/Textilpflegesymbole/refs/heads/main/makros.md
+           https://raw.githubusercontent.com/Ifi-DiAgnostiK-Project/LiaScript_ImageQuiz/refs/heads/main/README.md
+           https://raw.githubusercontent.com/Ifi-DiAgnostiK-Project/Bildersammlung/refs/heads/main/makros.md
+-->
+
+# Kurztest zum Kurs ZAHN 2-23: Partielle Prothese (MoGu)
+
+Sie haben in den letzten Tagen den Herstellungsprozess sowie die Arbeits- und Hilfsmittel für das Herstellen von partiellem Zahnersatz kennengelernt. <br> <br> __Überprüfen Sie Ihr Wissen.__
+
+
+<!-- class="highlight" -->
+Wir wünschen Ihnen viel Erfolg und Spaß beim Beantworten der Fragen!
+
+<br>
+<center>
+
+
+![Modellguss](assets/images/bruecke_old.jpeg "[_Quelle: Wikipedia, Von www.dr-horn.com_, CC BY-SA 3.0](https://de.wikipedia.org/wiki/Modellgussprothese)")<!-- style="width: 600px" -->
+
+</center>
+
+
+## 1. Mindestabstand
+
+<section class="flex-container border">
+<div class="flex-child">
+
+<!--style="color: blue; font-weight: bolder"-->Wie hoch sollte der Mindesabstand zum marginalen Parodontium des Sublingualbügels sein?
+
+<!-- data-randomize -->
+- [( )] 2 mm
+- [(X)] 4 mm
+- [( )] 6 mm
+- [( )] 8 mm
+
+
+</div>
+</section>
+
+
+<br>
+<center>
+
+
+![Zähne mit Männeln](assets/images/arbeiter_an_gebiss.jpg "_Quelle: Pixabay, Marco Federmann_")<!-- style="max-width: 300px; width: 100%" -->
+
+</center>
+
+## 2. Art der Klammergestaltung
+
+<section class="flex-container border">
+<div class="flex-child">
+
+<!-- class="highlight"-->
+Sehen Sie sich die erste Abbildung an.
+
+<!-- class="highlight"-->
+Welche Art der Klammergestaltung sollte hier genutzt werden?
+
+<!-- data-randomize -->
+- [( )] Sattelnahe Abstützung
+- [(X)] Sattelferne Abstützung
+- [( )] Palatinale Abstützung
+- [( )] Ringklammer
+- [( )] Retensionsarm endet im okklusalen Drittel
+- [( )] Klammer ausschließlich auf dem Gingivasaum
+
+
+</div>
+<div class="flex-child-0">
+
+
+![Sattelferne Unterstützung](assets/images/keine_vorderzähne.jpg "_Quelle: HWK Dresden, Alexander Meiwald_")<!-- style="max-width: 300px; width: 100%" -->
+
+
+</div>
+</section>
+
+<section class="flex-container border">
+<div class="flex-child">
+
+<!-- class="highlight"-->
+Sehen Sie sich die zweite Abbildung an.
+
+<!-- class="highlight"-->
+Welche Art der Klammergestaltung sollte hier genutzt werden?
+
+<!-- data-randomize -->
+- [(X)] Sattelnahe Abstützung
+- [( )] Sattelferne Abstützung
+- [( )] Inzisiale Abstützung
+- [( )] Ringklammer
+- [( )] Retensionsarm liegt ausschließlich auf der Kaufläche
+- [( )] Klammer ohne Auflagefläche
+
+
+</div>
+<div class="flex-child-0">
+
+
+![Sattelnahe Abstützung](assets/images/zahnluecke.jpg "_Quelle: HWK Dresden, Alexander Meiwald_")<!-- style="max-width: 300px; width: 100%" -->
+
+
+</div>
+</section>
+
+
+## 3. Schmelzverfahren - Metall
+
+<section class="flex-container border">
+<div class="flex-child">
+
+<!--style="color: blue; font-weight: bolder"-->Welche Methoden gibt es zum Schmelzen von Metall?
+
+<!--style="color: red"-->Hinweis: Es sind mehrere Antworten richtig.
+
+<!-- data-randomize -->
+- [[X]] Offene Flamme
+- [[X]] Widerstand-Schmelzen
+- [[X]] Induktions-Schmelzen
+- [[ ]] Ultraschall-Schmelzen
+- [[ ]] Vakuumverdampfen
+- [[ ]] Kaltpressen unter Hochdruck
+- [[ ]] Elektrlytisches Auflösen
+- [[ ]] Laser-Resonanz-Schmelzen
+
+</div>
+</section>
+
+
+<br>
+<center>
+
+
+![Fragezeichen](assets/images/fragezeichen.jpg "_Quelle: Pixabay, Peggy+Marco_")<!-- style="max-width: 200px; width: 100%" -->
+
+<!-- style="max-width: 300px; width: 100%" -->
+
+</center>
+
+## 4. Akronyme und Abkürzungen
+
+<section class="flex-container border">
+<div class="flex-child">
+
+<!--style="color: blue; font-weight: bolder"-->Ziehen Sie die jeweils richtige Antwort in das entsprechende Feld.
+
+<!-- data-randomize data-show-partial-solution -->
+Das Akronym NEM<!--style="color: green; font-weight: bolder"--> steht für [->[  Edelmetall | (Nichtedelmetalllegierung) ]] und EM<!--style="color: green; font-weight: bolder"--> für  [->[  (Edelmetalllegierung) | Elektromagnet ]].
+
+</div>
+</section>
+
+<section class="flex-container border">
+<div class="flex-child">
+
+<!--style="color: blue; font-weight: bolder"-->Ziehen Sie die jeweils richtige Antwort in das entsprechende Feld.
+
+<!-- data-randomize data-show-partial-solution -->
+Die Abkürzung CoCr<!--style="color: green; font-weight: bolder"--> steht für [->[  (Cobalt-Chrom-Legierung) | Kupfer-Chrom-Legierung ]] und Ti<!--style="color: green; font-weight: bolder"--> für  [->[  Zinn | (Titan) ]].
+
+</div>
+</section>
+
+
+<section class="flex-container border">
+<div class="flex-child">
+
+<!--style="color: blue; font-weight: bolder"-->Ziehen Sie die jeweils richtige Antwort in das entsprechende Feld.
+
+<!-- data-randomize data-show-partial-solution -->
+Das Kürzel PMMA<!--style="color: green; font-weight: bolder"--> steht für [->[  Plymerisiertes Metall-Matrix-Aluminium | (Polymethylmethacrylat)) ]] und RPD<!--style="color: green; font-weight: bolder"--> für  [->[  (Removable Partial Denture) | Rigid Permanent Denture]].
+
+</div>
+</section>
+
+## 5. Mischungsverhältnis Einbettmasse
+
+<!--class="highlight"-->
+Wieviel Liquid und wieviel destilliertes Wasser sind zu mischen, wenn 80 ml Einbettmasseflüssigkeit zum Einbetten einer Muffel benötigt werden?
+<br>
+Das Mischungsverhältnis beträgt 80%.
+
+
+<section class="flex-container" style="padding: 1rem;">
+<div style="padding-top:3rem;">
+
+</div>
+<div class="flex-child">
+
+![Sheraliquid](assets/images/bego_einbettmasse_fluessigkeit.jpg "_Quelle: HWK Dresden_")<!-- style="max-width: 150px; width: 100%" -->
+
+</div>
+<div class="flex-child">
+
+![Einbettmasse](assets/images/chipstuete.jpg "_Quelle: HWK Dresden_")<!-- style="max-width: 150px; width: 100%" -->
+
+
+</div>
+</section>
+
+
+----------------------
+
+<section class="flex-container border">
+<div class="flex-child">
+
+<!--class="highlight"-->
+❓Wie viel ml Sheraliquid werden benötigt?
+<br>
+❓ Wie viel ml destilliertes Wasser werden benötigt?
+
+<!-- data-randomize -->
+- [( )] Liq. 70 ml  und  H₂O 10 ml
+- [( )] Liq. 60 ml  und  H₂O 20 ml
+- [( )] Liq. 75 ml  und  H₂O 5 ml
+- [( )] Liq. 50 ml  und  H₂O 30 ml
+- [(X)] Liq. 64 ml  und  H₂O 16 ml
+*******
+Berechnung:
+===========
+
+80 ml = 100% = 1
+<br>
+x  ml =  80% = 0,8
+
+--------
+
+80 ml x 0,8 = 64 ml Liquid
+<br>
+80 ml - 64 ml = 16 ml destilliertes Wasser
+
+
+*****
+
+</div>
+</section>
+
+
+
+## Super gemacht! 🙌
+
+
+<center>
+![Jubel](assets/images/colorfull_jumping.jpg "_Quelle: Pixabay, geralt_")
+</center>
