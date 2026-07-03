@@ -67,7 +67,7 @@ Wir wünschen Ihnen viel Erfolg und Spaß beim Beantworten der Fragen!
 <center>
 
 
-![Zähne mit Männeln](assets/images/arbeiter_an_gebiss.jpg "_Quelle: Pixabay, Marco Federmann_")<!-- style="max-width: 300px; width: 100%" -->
+![Nahaufnahme eines geöffneten Mundes mit sichtbaren Zähnen während einer zahnärztlichen Untersuchung.](assets/images/arbeiter_an_gebiss.jpg "Zahnärztliche Untersuchung mit Fokus auf Zähne und Mundraum. Bild von [marcofedermann via Pixabay](https://pixabay.com/photos/teeth-dentist-tooth-dental-mouth-6062743/), Pixabay Content License, veröffentlicht am 3. März 2021.")<!-- style="max-width: 300px; width: 100%" -->
 
 </center>
 
@@ -157,7 +157,7 @@ Welche Art der Klammergestaltung sollte hier genutzt werden?
 <center>
 
 
-![Fragezeichen](assets/images/fragezeichen.jpg "_Quelle: Pixabay, Peggy+Marco_")<!-- style="max-width: 200px; width: 100%" -->
+![Rotes Fragezeichen als Symbol für Fragen, Hilfe und Antworten.](assets/images/fragezeichen.jpg "Fragezeichen als Symbol für Fragen, Hilfe und Antworten. Bild von [geralt via Pixabay](https://pixabay.com/de/photos/frage-fragezeichen-hilfe-antwort-2309042/), Pixabay Content License.")<!-- style="max-width: 200px; width: 100%" -->
 
 <!-- style="max-width: 300px; width: 100%" -->
 
@@ -267,5 +267,5 @@ x  ml =  80% = 0,8
 
 
 <center>
-![Jubel](assets/images/colorfull_jumping.jpg "_Quelle: Pixabay, geralt_")
+![Bunte Silhouetten mehrerer springender Menschen vor weißem Hintergrund als Symbol für Freude, Spaß und Lebensfreude.](assets/images/colorfull_jumping.jpg "Farbige Silhouetten springender Menschen als Ausdruck von Freude und Spaß. Bild von [geralt via Pixabay](https://pixabay.com/de/illustrations/freude-springen-luftsprung-spa%C3%9F-3940425/), Pixabay Content License, veröffentlicht am 19. Januar 2019.")
 </center>
